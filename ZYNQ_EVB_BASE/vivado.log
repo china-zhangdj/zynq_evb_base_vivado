@@ -1,0 +1,323 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Oct 18 00:22:32 2025
+# Process ID: 7724
+# Current directory: F:/zynq/pynq/ZYNQ_EVB_BASE
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent3400 F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.xpr
+# Log file: F:/zynq/pynq/ZYNQ_EVB_BASE/vivado.log
+# Journal file: F:/zynq/pynq/ZYNQ_EVB_BASE\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 778.465 ; gain = 186.863
+update_compile_order -fileset sources_1
+open_bd_design {F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/ZYNQ.bd}
+Adding cell -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding cell -- xilinx.com:module_ref:led_test:1.0 - led_test_0
+Adding cell -- xilinx.com:module_ref:ws2812_oneled:1.0 - ws2812_oneled_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_1
+WARNING: [BD 41-1731] Type mismatch between connected pins: /processing_system7_0/FCLK_CLK0(clk) and /led_test_0/clk_i(undef)
+Successfully read diagram <ZYNQ> from BD file <F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/ZYNQ.bd>
+delete_bd_objs [get_bd_nets xlconstant_0_dout]
+connect_bd_net [get_bd_pins xlconstant_0/dout] [get_bd_pins ws2812_oneled_0/B]
+expected number but got ""
+startgroup
+set_property -dict [list CONFIG.CONST_VAL {50}] [get_bd_cells xlconstant_0]
+endgroup
+save_bd_design
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+Wrote  : <F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/ui/bd_bdecc542.ui> 
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+WARNING: [BD 41-927] Following properties on pin /ws2812_oneled_0/clk have been updated from connected ip. They may not be synchronized with cell properties. You can set property on pin directly to confirm the value and resolve the warning.
+	CLK_DOMAIN=ZYNQ_processing_system7_0_0_FCLK_CLK0 
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/ws2812_oneled_0/R
+/ws2812_oneled_0/G
+
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/sim/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hdl/ZYNQ_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block led_test_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ws2812_oneled_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+Exporting to file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ.hwh
+Generated Block Design Tcl file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ_bd.tcl
+Generated Hardware Definition File F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.hwdef
+[Sat Oct 18 00:27:05 2025] Launched ZYNQ_processing_system7_0_0_synth_1, synth_1...
+Run output will be captured here:
+ZYNQ_processing_system7_0_0_synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/ZYNQ_processing_system7_0_0_synth_1/runme.log
+synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/synth_1/runme.log
+[Sat Oct 18 00:27:05 2025] Launched impl_1...
+Run output will be captured here: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:09 ; elapsed = 00:00:13 . Memory (MB): peak = 1092.793 ; gain = 144.281
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.127 . Memory (MB): peak = 1806.223 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.127 . Memory (MB): peak = 1806.223 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1806.223 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+WARNING: [Designutils 20-3303] unexpected site type 'IOPAD' in HDPYFinalizeIO
+INFO: [Common 17-14] Message 'Designutils 20-3303' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:09 . Memory (MB): peak = 1909.867 ; gain = 817.074
+close_design
+pwd
+F:/zynq/pynq/ZYNQ_EVB_BASE
+file copy -force F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/ZYNQ_wrapper.bit F:/zynq/pynq/ZYNQ_EVB_BASE/base.bit
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+WARNING: [Common 17-259] Unknown Tcl command 'bootgen -image conv.bif -arch zynq -process_bitstream bin' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+
+****** Xilinx Bootgen v2018.3
+  **** Build date : Dec  7 2018-00:33:34
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+[ERROR]  : Output File ./base.bit.bin already exists in the path
+           Use '-w on' option to force overwrite
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+WARNING: [Common 17-259] Unknown Tcl command 'bootgen -image conv.bif -arch zynq -process_bitstream bin' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+
+****** Xilinx Bootgen v2018.3
+  **** Build date : Dec  7 2018-00:33:34
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+regenerate_bd_layout
+regenerate_bd_layout
+regenerate_bd_layout
+regenerate_bd_layout
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:dds_compiler:6.0 dds_compiler_0
+endgroup
+set_property location {0.5 60 131} [get_bd_cells dds_compiler_0]
+set_property location {2 505 -109} [get_bd_cells dds_compiler_0]
+set_property -dict [list CONFIG.PartsPresent {Phase_Generator_and_SIN_COS_LUT} CONFIG.DDS_Clock_Rate {50} CONFIG.Mode_of_Operation {Standard} CONFIG.Parameter_Entry {System_Parameters} CONFIG.Spurious_Free_Dynamic_Range {45} CONFIG.Frequency_Resolution {1} CONFIG.Output_Selection {Sine} CONFIG.Output_Frequency1 {0.000001} CONFIG.Frequency_Resolution {1} CONFIG.Noise_Shaping {Auto} CONFIG.Phase_Width {26} CONFIG.Output_Width {8} CONFIG.Has_Phase_Out {true} CONFIG.DATA_Has_TLAST {Not_Required} CONFIG.S_PHASE_Has_TUSER {Not_Required} CONFIG.M_DATA_Has_TUSER {Not_Required} CONFIG.Latency {3} CONFIG.PINC1 {1}] [get_bd_cells dds_compiler_0]
+connect_bd_net [get_bd_pins dds_compiler_0/m_axis_data_tdata] [get_bd_pins ws2812_oneled_0/R]
+WARNING: [BD 41-1306] The connection to interface pin /dds_compiler_0/m_axis_data_tdata is being overridden by the user. This pin will not be connected as a part of interface connection M_AXIS_DATA
+connect_bd_net [get_bd_pins dds_compiler_0/aclk] [get_bd_pins processing_system7_0/FCLK_CLK0]
+save_bd_design
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+Wrote  : <F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/ui/bd_bdecc542.ui> 
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+WARNING: [BD 41-927] Following properties on pin /ws2812_oneled_0/clk have been updated from connected ip. They may not be synchronized with cell properties. You can set property on pin directly to confirm the value and resolve the warning.
+	CLK_DOMAIN=ZYNQ_processing_system7_0_0_FCLK_CLK0 
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/ws2812_oneled_0/G
+
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/sim/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hdl/ZYNQ_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block led_test_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ws2812_oneled_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+WARNING: [IP_Flow 19-3452] Invalid long/float value '5e+07' specified for parameter 'FREQ_HZ(aclk_intf)' for ZYNQ_dds_compiler_0_0.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block dds_compiler_0 .
+Exporting to file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ.hwh
+Generated Block Design Tcl file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ_bd.tcl
+Generated Hardware Definition File F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.hwdef
+[Sat Oct 18 01:00:40 2025] Launched ZYNQ_dds_compiler_0_0_synth_1, synth_1...
+Run output will be captured here:
+ZYNQ_dds_compiler_0_0_synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/ZYNQ_dds_compiler_0_0_synth_1/runme.log
+synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/synth_1/runme.log
+[Sat Oct 18 01:00:40 2025] Launched impl_1...
+Run output will be captured here: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/runme.log
+file copy -force F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/ZYNQ_wrapper.bit F:/zynq/pynq/ZYNQ_EVB_BASE/base.bit
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+WARNING: [Common 17-259] Unknown Tcl command 'bootgen -image conv.bif -arch zynq -process_bitstream bin' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+
+****** Xilinx Bootgen v2018.3
+  **** Build date : Dec  7 2018-00:33:34
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+WARNING: [Common 17-259] Unknown Tcl command 'bootgen -image conv.bif -arch zynq -process_bitstream bin' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+
+****** Xilinx Bootgen v2018.3
+  **** Build date : Dec  7 2018-00:33:34
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+[ERROR]  : Output File ./base.bit.bin already exists in the path
+           Use '-w on' option to force overwrite
+delete_bd_objs [get_bd_nets xlconstant_0_dout]
+delete_bd_objs [get_bd_nets dds_compiler_0_m_axis_data_tdata]
+connect_bd_net [get_bd_pins dds_compiler_0/m_axis_data_tdata] [get_bd_pins ws2812_oneled_0/G]
+WARNING: [BD 41-1306] The connection to interface pin /dds_compiler_0/m_axis_data_tdata is being overridden by the user. This pin will not be connected as a part of interface connection M_AXIS_DATA
+delete_bd_objs [get_bd_cells xlconstant_0]
+WARNING: [IP_Flow 19-4684] Expected long value for param aclk_intf.FREQ_HZ but, float/scientific notation value 5e+07 is provided. The value is converted to long type(50000000)
+WARNING: [IP_Flow 19-4684] Expected long value for param M_AXIS_DATA.FREQ_HZ but, float/scientific notation value 5e+07 is provided. The value is converted to long type(50000000)
+WARNING: [IP_Flow 19-4684] Expected long value for param M_AXIS_PHASE.FREQ_HZ but, float/scientific notation value 5e+07 is provided. The value is converted to long type(50000000)
+startgroup
+set_property -dict [list CONFIG.Output_Selection {Sine} CONFIG.Has_Phase_Out {false} CONFIG.Output_Frequency1 {0.00001} CONFIG.M_DATA_Has_TUSER {Not_Required} CONFIG.PINC1 {1101}] [get_bd_cells dds_compiler_0]
+endgroup
+save_bd_design
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+Wrote  : <F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/ui/bd_bdecc542.ui> 
+reset_run synth_1
+reset_run ZYNQ_dds_compiler_0_0_synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+WARNING: [BD 41-927] Following properties on pin /ws2812_oneled_0/clk have been updated from connected ip. They may not be synchronized with cell properties. You can set property on pin directly to confirm the value and resolve the warning.
+	CLK_DOMAIN=ZYNQ_processing_system7_0_0_FCLK_CLK0 
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/ws2812_oneled_0/R
+/ws2812_oneled_0/B
+
+Wrote  : <F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.srcs\sources_1\bd\ZYNQ\ZYNQ.bd> 
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/sim/ZYNQ.v
+VHDL Output written to : F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hdl/ZYNQ_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block led_test_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ws2812_oneled_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+WARNING: [IP_Flow 19-3452] Invalid long/float value '5e+07' specified for parameter 'FREQ_HZ(aclk_intf)' for ZYNQ_dds_compiler_0_0.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block dds_compiler_0 .
+Exporting to file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ.hwh
+Generated Block Design Tcl file F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/hw_handoff/ZYNQ_bd.tcl
+Generated Hardware Definition File F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.srcs/sources_1/bd/ZYNQ/synth/ZYNQ.hwdef
+[Sat Oct 18 01:07:03 2025] Launched ZYNQ_dds_compiler_0_0_synth_1, synth_1...
+Run output will be captured here:
+ZYNQ_dds_compiler_0_0_synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/ZYNQ_dds_compiler_0_0_synth_1/runme.log
+synth_1: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/synth_1/runme.log
+[Sat Oct 18 01:07:03 2025] Launched impl_1...
+Run output will be captured here: F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/runme.log
+file copy -force F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.runs/impl_1/ZYNQ_wrapper.bit F:/zynq/pynq/ZYNQ_EVB_BASE/base.bit
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+WARNING: [Common 17-259] Unknown Tcl command 'bootgen -image conv.bif -arch zynq -process_bitstream bin' sending command to the OS shell for execution. It is recommended to use 'exec' to send the command to the OS shell.
+
+
+****** Xilinx Bootgen v2018.3
+  **** Build date : Dec  7 2018-00:33:34
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 18 01:09:46 2025...

@@ -1,0 +1,1 @@
+bootgen -image conv.bif -arch zynq -process_bitstream bin

@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Oct 18 00:08:48 2025
+# Process ID: 8904
+# Current directory: F:/zynq/pynq/ZYNQ_EVB_BASE
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent20132 F:\zynq\pynq\ZYNQ_EVB_BASE\ZYNQ_EVB_BASE.xpr
+# Log file: F:/zynq/pynq/ZYNQ_EVB_BASE/vivado.log
+# Journal file: F:/zynq/pynq/ZYNQ_EVB_BASE\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project F:/zynq/pynq/ZYNQ_EVB_BASE/ZYNQ_EVB_BASE.xpr
+pwd
+bootgen -image conv.bif -arch zynq -process_bitstream bin
+update_compile_order -fileset sources_1
